@@ -26,18 +26,18 @@ garantindo sincronização perfeita entre áudio e vídeo.
 
 ```bash
 python ytbaixar.py
-
-📂 Estrutura do projeto
+```
+## 📂 Estrutura do projeto
 YTDOWNLOADER/
 ├── ytbaxar.py
 ├── .gitignore
 └── README.md
 
-⚠️ Aviso legal
+## ⚠️ Aviso legal
 
 Este projeto é apenas para fins educacionais.
 O uso deve respeitar os Termos de Serviço do YouTube e as leis de direitos autorais vigentes.
 
-👤 Autor
+## 👤 Autor
 
 Matheus Vieira Peres
